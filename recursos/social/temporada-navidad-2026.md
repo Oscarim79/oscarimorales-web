@@ -113,7 +113,9 @@ Un solo párrafo, el mismo en las tres redes. En Instagram cierra con «Link en 
 
 **#30** · https://oscarimorales.com/navidad-supuesto-origen-pagano
 
-> Si la Navidad es pagana por su origen, ¿qué hacemos con las argollas de matrimonio, las velas del pastel y los nombres de los días de la semana? Antes de repetir el argumento, examinen la historia, el concepto y la Biblia.
+> Si la Navidad es pagana por su origen, ¿qué hacemos con las argollas de boda, los días de la semana o la palabra «evangelio»? Antes de repetir el argumento, examinemos la historia, el concepto y la Biblia.
+
+(Cambiado el 8-dic: las velas del pastel salieron porque su origen pagano no está documentado. Pack completo en `030-navidad-supuesto-origen-pagano/`.)
 
 **#31** · https://oscarimorales.com/navidad-los-primeros-cristianos
 

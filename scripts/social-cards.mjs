@@ -130,7 +130,7 @@ else if (fm.quote) { frase = fm.quote; console.warn('⚠ Sin --frase: uso la fra
 else uso('Falta la frase: usa --frase "Renglón 1|Renglón 2|*énfasis*"');
 
 if (!fm.cover || fm.cover === 'auto') uso('Este post no tiene portada de imagen (cover: "auto"); las tarjetas usan la portada como fondo.');
-const cover = path.join(ROOT, fm.cover);
+const cover = path.join(ROOT, fm.cover.replace(/^https?:\/\/(www\.)?oscarimorales\.com\//, '')); // portadas viejas: URL del sitio → archivo local
 if (!fs.existsSync(cover)) uso(`No existe la portada: ${fm.cover}`);
 
 const plantilla = fs.readFileSync(path.join(SOCIAL, 'plantilla.html'), 'utf8');

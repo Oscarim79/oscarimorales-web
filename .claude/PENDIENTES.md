@@ -9,6 +9,20 @@
 
 ---
 
+## 📍 Dónde nos quedamos (8-dic-2026): Navidad #30 — segunda revisión y pack social
+
+- **Segunda revisión histórica del #30** (pedida por Oscar) en la rama `ccr-d89a92a5-wgof83`, **pendiente de que Oscar
+  apruebe pasarla a `main`**: Elena convertida por Constantino (Eusebio), visión antes del puente Milvio (312) en vez de
+  «conquistar el poder absoluto», edicto de Galerio (311), donatistas como deducción de McGowan (Sermón 202 de Agustín),
+  la fiesta del Sol del 25-dic sin prueba anterior a la Navidad (Hijmans), Agustín *De Trinitate* 4.5, inscripción de
+  Priene para «evangelio», textos del día del Señor, enlace de argollas. Citas de 1 Co 8:13 y 10:31 cotejadas (NBLA = NBLH).
+- `scripts/social-cards.mjs` ahora acepta portadas con URL de oscarimorales.com (posts viejos) y las busca en local.
+- **Pack social** en `recursos/social/030-navidad-supuesto-origen-pagano/` (frase: «Celebrar que Dios se hizo hombre es lo
+  contrario de adorar al Sol»). Párrafo de redes cambiado: sin las velas del pastel (origen pagano no documentado).
+- **Observaciones teológicas entregadas a Oscar** (sin cambiar el texto): principio regulador / calendario litúrgico,
+  «maldición de Génesis 3», «redimir las cosas», 1 Co 10:14-22 y Romanos 14:5-6.
+- Recordatorio de Calendar puesto hoy a las 12:00 (además del de las 10:00).
+
 ## 📍 Dónde nos quedamos (20-nov-2026): post de Thanksgiving PUBLICADO
 
 **«Dar gracias no tiene pasaporte»** ✅ publicado el viernes 20-nov-2026 a las 12:30 p. m. por la tarea programada
