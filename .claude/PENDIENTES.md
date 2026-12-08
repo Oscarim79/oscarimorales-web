@@ -21,6 +21,9 @@
 - **Correcciones teológicas APLICADAS** (Oscar: «me gustan las correcciones, hazlas»): Adviento como calendario de
   «muchas iglesias»; culto (Confesión 1689 cap. 22) vs. libertad en casa (Ro 14:5-6); Génesis 3 → mundo caído y gracia
   común; 1 Ti 4:4-5; 1 Co 8:4; límite de 1 Co 10:21 y 10:25. Citas NBLA cotejadas en Bible Gateway.
+- **Recorte posterior (pedido de Oscar, 8-dic):** fuera la gracia común, la biografía de Constantino (Elena, Galerio) y el
+  párrafo de la Confesión 1689 (culto vs. casa); donatistas en dos frases; Romanos 14:5-6 se queda. Oscar preguntó si el
+  «consumismo» de la anécdota de su papá sobra: Claude recomendó dejarlo (prepara la objeción comercial); decide él.
 - **Publicado en `main` el 8-dic.** Falta que Oscar comparta en redes al mediodía y envíe el correo.
 - Recordatorio de Calendar puesto hoy a las 12:00 (además del de las 10:00).
 
