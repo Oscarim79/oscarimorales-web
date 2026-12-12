@@ -9,6 +9,14 @@
 
 ---
 
+## 📍 Dónde nos quedamos (12-dic-2026): Navidad #31, compartido con dos días de retraso
+
+- El #31 tocaba el jue 10-dic y se olvidó. Oscar lo comparte hoy, sáb 12-dic. Pack en
+  `recursos/social/031-navidad-los-primeros-cristianos/` (frase: «La costumbre no nació de un decreto de
+  Constantino», sacada de la sección EXISTE EVIDENCIA; post.jpg, historia.jpg, caption, facebook, x). Sin boletín
+  (Oscar pidió solo imagen y texto para redes). Rama `claude/epic-gates-s9sos6`, falta pasar a `main`.
+- Sigue el calendario: #34 mar 15-dic, #33 jue 17-dic, #35 mar 22-dic, 10:00 a. m.
+
 ## 📍 Dónde nos quedamos (8-dic-2026): Navidad #30 — segunda revisión y pack social
 
 - **Segunda revisión histórica del #30** (pedida por Oscar) en la rama `ccr-d89a92a5-wgof83`, (ya en `main`): Elena convertida por Constantino (Eusebio), visión antes del puente Milvio (312) en vez de
