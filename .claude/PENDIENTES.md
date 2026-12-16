@@ -21,6 +21,8 @@
   hechos el 16-dic. Frases: #34 «El árbol nació como una costumbre cristiana de invierno, no como un altar»;
   #33 «Las ovejas pastan tranquilamente en los días y noches heladas»; #35 «Recordemos siempre el regalo de
   Dios: Su propio Hijo». Falta que Oscar confirme cada publicación.
+- **16-dic:** Oscar decidió no enviar los correos de Adviento 4 (19-dic) y 5 (23-dic). Sus recordatorios de Google
+  Calendar se borraron. El #33 sigue a las 10:30 del sáb 19-dic.
 
 ## 📍 Dónde nos quedamos (8-dic-2026): Navidad #30 — segunda revisión y pack social
 
