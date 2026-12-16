@@ -15,7 +15,12 @@
   `recursos/social/031-navidad-los-primeros-cristianos/` (frase: «La costumbre no nació de un decreto de
   Constantino», sacada de la sección EXISTE EVIDENCIA; post.jpg, historia.jpg, caption, facebook, x). Sin boletín
   (Oscar pidió solo imagen y texto para redes). Ya en `main` (16-dic).
-- Sigue el calendario: #34 mar 15-dic, #33 jue 17-dic, #35 mar 22-dic, 10:00 a. m.
+- **16-dic:** el #34 (mar 15) también se pasó. Calendario nuevo aprobado por Oscar: #34 jue 17-dic 10:00,
+  #33 sáb 19-dic 10:30 (a las 10:00 está el correo de Adviento 4) y #35 mar 22-dic 10:00. Recordatorios de
+  Google Calendar movidos y con «Tarjeta: lista». Packs de los tres (post.jpg, historia.jpg, caption, facebook, x)
+  hechos el 16-dic. Frases: #34 «El árbol nació como una costumbre cristiana de invierno, no como un altar»;
+  #33 «Las ovejas pastan tranquilamente en los días y noches heladas»; #35 «Recordemos siempre el regalo de
+  Dios: Su propio Hijo». Falta que Oscar confirme cada publicación.
 
 ## 📍 Dónde nos quedamos (8-dic-2026): Navidad #30 — segunda revisión y pack social
 
