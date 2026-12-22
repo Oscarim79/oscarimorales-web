@@ -9,6 +9,13 @@
 
 ---
 
+## 📍 Dónde nos quedamos (22-dic-2026): Navidad #35 publicado en Instagram
+
+- **Hecho:** Oscar confirmó el 22-dic que publicó el #35 en Instagram (post e Historia con `historia.jpg`). El enlace del
+  post se comprobó ese día y carga bien.
+- **Falta confirmar:** si salieron el #34 (jue 17-dic) y el #33 (sáb 19-dic), y si el #35 se compartió en Facebook y X.
+- `oscarimorales.com` quedó permitido en la red del entorno Default: las próximas sesiones pueden abrir el blog.
+
 ## 📍 Dónde nos quedamos (12-dic-2026): Navidad #31, compartido con dos días de retraso
 
 - El #31 tocaba el jue 10-dic y se olvidó. Oscar lo comparte hoy, sáb 12-dic. Pack en

@@ -98,7 +98,7 @@ sube cada post (decisión de Oscar, 6-nov), incluidas las de vacaciones.
 | Jue 10 dic | #31 Y los primeros cristianos | Se pasó; compartido el 12-dic |
 | Jue 17 dic | #34 Iconos, símbolos y tradiciones I | Movido el 16-dic (se pasó el 15); pack listo |
 | Sáb 19 dic (10:30) | #33 El invierno en Israel | Movido el 16-dic; pack listo |
-| Mar 22 dic | #35 Iconos, símbolos y tradiciones II | Pack listo (16-dic) |
+| Mar 22 dic | #35 Iconos, símbolos y tradiciones II | Publicado en Instagram (22-dic) |
 
 Calendarios anteriores: 30-oct (lunes 23-nov a 21-dic) y 6-nov por la mañana (lunes 7-dic a 4-ene).
 El #29 de Halloween no hace falta compartirlo aparte: el #62 ya lo enlaza.
