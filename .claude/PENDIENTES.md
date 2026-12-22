@@ -13,7 +13,8 @@
 
 - **Hecho:** Oscar confirmó el 22-dic que publicó el #35 en Instagram (post e Historia con `historia.jpg`). El enlace del
   post se comprobó ese día y carga bien.
-- **Falta confirmar:** si salieron el #34 (jue 17-dic) y el #33 (sáb 19-dic), y si el #35 se compartió en Facebook y X.
+- **Hecho:** Oscar confirmó el 22-dic que el #34 y el #33 ya salieron (tocaban el 17 y el 19-dic).
+- **Falta confirmar:** si el #35 se compartió en Facebook y X.
 - `oscarimorales.com` quedó permitido en la red del entorno Default: las próximas sesiones pueden abrir el blog.
 
 ## 📍 Dónde nos quedamos (12-dic-2026): Navidad #31, compartido con dos días de retraso
@@ -27,7 +28,7 @@
   Google Calendar movidos y con «Tarjeta: lista». Packs de los tres (post.jpg, historia.jpg, caption, facebook, x)
   hechos el 16-dic. Frases: #34 «El árbol nació como una costumbre cristiana de invierno, no como un altar»;
   #33 «Las ovejas pastan tranquilamente en los días y noches heladas»; #35 «Recordemos siempre el regalo de
-  Dios: Su propio Hijo». Falta que Oscar confirme cada publicación.
+  Dios: Su propio Hijo». Los tres ya salieron (confirmado el 22-dic).
 - **16-dic:** Oscar decidió no enviar los correos de Adviento 4 (19-dic) y 5 (23-dic). Sus recordatorios de Google
   Calendar se borraron. El #33 sigue a las 10:30 del sáb 19-dic.
 
