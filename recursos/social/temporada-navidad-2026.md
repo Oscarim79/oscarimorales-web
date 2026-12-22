@@ -96,8 +96,8 @@ sube cada post (decisión de Oscar, 6-nov), incluidas las de vacaciones.
 | 30-31 oct | #62 El 31 de octubre sin miedo | Enviado |
 | Mar 8 dic | #30 Su supuesto origen pagano | Corregido, listo |
 | Jue 10 dic | #31 Y los primeros cristianos | Se pasó; compartido el 12-dic |
-| Jue 17 dic | #34 Iconos, símbolos y tradiciones I | Movido el 16-dic (se pasó el 15); pack listo |
-| Sáb 19 dic (10:30) | #33 El invierno en Israel | Movido el 16-dic; pack listo |
+| Jue 17 dic | #34 Iconos, símbolos y tradiciones I | Movido el 16-dic (se pasó el 15); publicado (confirmado el 22-dic) |
+| Sáb 19 dic (10:30) | #33 El invierno en Israel | Movido el 16-dic; publicado (confirmado el 22-dic) |
 | Mar 22 dic | #35 Iconos, símbolos y tradiciones II | Publicado en Instagram (22-dic) |
 
 Calendarios anteriores: 30-oct (lunes 23-nov a 21-dic) y 6-nov por la mañana (lunes 7-dic a 4-ene).
